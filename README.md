@@ -2,6 +2,8 @@
 
 An alternative server implementation of the Bitwarden Client API, written in Rust and compatible with [official Bitwarden clients](https://bitwarden.com/download/) [[disclaimer](#disclaimer)], perfect for self-hosted deployment where running the official resource-heavy service might not be ideal.
 
+This fork adds standalone authenticator sync and opt-in MCP TOTP. The handoff for the next person is [HANDOFF.md](HANDOFF.md)（中文接手说明）.
+
 ---
 
 [![GitHub Release](https://img.shields.io/github/release/dani-garcia/vaultwarden.svg?style=for-the-badge&logo=vaultwarden&color=005AA4)](https://github.com/dani-garcia/vaultwarden/releases/latest)
